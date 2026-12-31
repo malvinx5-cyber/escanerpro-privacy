@@ -1,0 +1,2 @@
+# escanerpro-privacy
+escanerpro-privacy
